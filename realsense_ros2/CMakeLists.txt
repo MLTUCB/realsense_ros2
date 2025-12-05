@@ -25,6 +25,7 @@ find_package(sensor_msgs REQUIRED)
 find_package(tf2_msgs REQUIRED)
 find_package(realsense2 REQUIRED)
 find_package(tf2_ros REQUIRED)
+find_package(tf2_sensor_msgs REQUIRED)
 find_package(pcl_conversions REQUIRED)
 find_package(cv_bridge REQUIRED)
 find_package(image_transport REQUIRED)
@@ -44,6 +45,7 @@ set(DEPENDENCIES
   sensor_msgs 
   tf2_msgs
   tf2_ros
+  tf2_sensor_msgs
   realsense2 
   pcl_conversions
   cv_bridge
