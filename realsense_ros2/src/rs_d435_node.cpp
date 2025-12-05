@@ -22,7 +22,7 @@
 #include <librealsense2/rs.hpp>
 #include <librealsense2/rsutil.h>
 #include <librealsense2/hpp/rs_processing.hpp>
-#include <cv_bridge/cv_bridge.hpp>
+#include <cv_bridge/cv_bridge.h>
 #include <rclcpp/logger.hpp>
 #include "realsense_ros2/constants.hpp"
 #include <chrono>
